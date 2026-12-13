@@ -1,0 +1,5 @@
+name: council_gauntlet
+title: Run a Council Pass Before a Build and a Gauntlet Pass After It
+description: Package the Council Gate and the Gauntlet as one reusable method any agent can adopt, so a build gets simulated expert advice before it starts and an independent adversarial review before it counts as done.
+category: Work and knowledge
+include_in_prompt: false
